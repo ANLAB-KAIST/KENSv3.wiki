@@ -21,7 +21,7 @@ Welcome to the KENSv3 wiki!
 
 ## Assignments
 
-- [[TCPAssignment Intro]]
+- [[Assignment Intro]]
 - [[Part I: Open and Bind]]
 - [[Part II: 3-way Handshaking]]
 - [[Part III: Data Transfer]]
