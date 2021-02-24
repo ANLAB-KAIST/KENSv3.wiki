@@ -41,7 +41,7 @@ sudo apt update && sudo apt install -y g++ gdb make ninja-build rsync zip
 
 ## Debugging
 
-1. Navigate to `TCPAssignment.cpp` and add a breakpoint
+1. Go to `TCPAssignment.cpp` and add a breakpoint
 ![vs-8](http://anlab-kaist.github.io/KENSv3/img/vs-8.png)
 2. Build and run to run debugger
 ![vs-9](http://anlab-kaist.github.io/KENSv3/img/vs-9.png)
