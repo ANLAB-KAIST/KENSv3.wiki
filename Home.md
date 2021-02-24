@@ -14,13 +14,13 @@ Welcome to the KENSv3 wiki!
 
 ## Core API
 
-- [[TCPAssignment]]
 - [[Packet]]
 - [[Timer]]
 - [[Routing]]
 
 ## Assignments
 
+- [[TCPAssignment]]
 - [[Part I]]
 - [[Part II]]
 - [[Part III]]
