@@ -40,7 +40,7 @@ $ open e.xcodeproj
 ## Debug
 
 
-1. Navigate source code
+1. Go to `TCPAssignment.cpp` 
 ![xcode-4](http://anlab-kaist.github.io/KENSv3/img/xcode-4.png)
 2. Add a break point
 ![xcode-5](http://anlab-kaist.github.io/KENSv3/img/xcode-5.png)
