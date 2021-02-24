@@ -20,7 +20,7 @@ Welcome to the KENSv3 wiki!
 
 ## Assignments
 
-- [[TCPAssignment]]
+- [[TCPAssignment Intro]]
 - [[Part I]]
 - [[Part II]]
 - [[Part III]]
