@@ -1,4 +1,4 @@
-## Prerequisite
+## Prerequisites
 
 ### Install Command Line Tools or Xcode
 
