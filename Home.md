@@ -22,10 +22,10 @@ Welcome to the KENSv3 wiki!
 ## Assignments
 
 - [[TCPAssignment Intro]]
-- [[Part I]]
-- [[Part II]]
-- [[Part III]]
-- [[Part IV]]
+- [[Part I: Open and Bind]]
+- [[Part II: 3-way Handshaking]]
+- [[Part III: Data Transfer]]
+- [[Part IV: Congestion Control]]
 
 ## Resources
 
