@@ -8,7 +8,7 @@ Install [Docker](https://www.docker.com)
 ```bash
 $ docker pull ghcr.io/anlab-kaist/kens:latest
 ```
-2. Make empty workspace directory
+2. Make empty `workspace` directory
 3. Run Docker container
 ```bash
 docker run -it -v$PWD/workspace:/workspace ghcr.io/anlab-kaist/kens:latest dev
