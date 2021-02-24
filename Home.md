@@ -19,6 +19,12 @@ Welcome to the KENSv3 wiki!
 - [[Timer]]
 - [[Routing]]
 
+## Assignments
+
+- [[Part I]]
+- [[Part II]]
+- [[Part III]]
+- [[Part IV]]
 
 ## Resources
 
