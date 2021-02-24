@@ -1,5 +1,0 @@
-## Prerequisite
-
-## CLI
-
-## Visual Studio
