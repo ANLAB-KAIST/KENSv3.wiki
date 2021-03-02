@@ -8,7 +8,7 @@
 
 1. Download and extract [latest version](https://github.com/ANLAB-KAIST/KENSv3/archive/master.zip).
 2. Open `cmd` and go to the extracted directory
-3. Prepare build files
+3. Prepare build files or use [CMake GUI](https://cmake.org/runningcmake/)
 ```cmd
 $ cmake -B build .
 ```
