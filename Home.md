@@ -24,6 +24,7 @@ Welcome to the KENSv3 wiki!
 ## Core API
 
 - [[Packet]]
+- [[System Call]]
 - [[Timer]]
 - [[Routing]]
 - [[Networking Utils]]
