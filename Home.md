@@ -13,13 +13,6 @@ Welcome to the KENSv3 wiki!
 | Docker (x64)          | [CLI](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Docker)                        |
 
 
-## Core API
-
-- [[Packet]]
-- [[Timer]]
-- [[Routing]]
-- [[Networking Utils]]
-
 ## Assignments
 
 - [[Assignment Intro]]
@@ -27,6 +20,14 @@ Welcome to the KENSv3 wiki!
 - [[Part II: 3-way Handshaking]]
 - [[Part III: Data Transfer]]
 - [[Part IV: Congestion Control]]
+
+## Core API
+
+- [[Packet]]
+- [[Timer]]
+- [[Routing]]
+- [[Networking Utils]]
+
 
 ## Resources
 
