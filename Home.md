@@ -27,7 +27,7 @@ Welcome to the KENSv3 wiki!
 - [System Call](https://github.com/ANLAB-KAIST/KENSv3/wiki/API:-System-Call)
 - [Timer](https://github.com/ANLAB-KAIST/KENSv3/wiki/API:-Timer)
 - [Routing](https://github.com/ANLAB-KAIST/KENSv3/wiki/API:-Routing)
-- [Networking Utils]](https://github.com/ANLAB-KAIST/KENSv3/wiki/API:-Networking-Utils)
+- [Networking Utils](https://github.com/ANLAB-KAIST/KENSv3/wiki/API:-Networking-Utils)
 
 ## Resources
 
