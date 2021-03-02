@@ -1,3 +1,7 @@
+## Disclaimer
+
+KENS under Windows native environment is unstable. Please, test your source codes in a different environment before submitting.
+
 ## Prerequisites
 
 - Install [Visual Studio 2019](https://visualstudio.microsoft.com/vs/). Other versions are not tested.
