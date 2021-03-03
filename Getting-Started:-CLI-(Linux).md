@@ -2,6 +2,7 @@
 
 ### Install build tools
 
+- [Compiler requirements](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Requirements)
 - for Debian/Ubuntu: (`sudo`) `apt install make gcc g++ gdb`
 - for CentOS/Fedora: (`sudo`) `yum install make gcc gcc-c++ gdb`
 
