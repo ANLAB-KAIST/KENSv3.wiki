@@ -24,4 +24,4 @@ Welcome to the KENSv3 wiki!
 
 ## Resources
 
-- [[API Documentation]]
+- [API Documentation](http://anlab-kaist.github.io/KENSv3/doc/)
