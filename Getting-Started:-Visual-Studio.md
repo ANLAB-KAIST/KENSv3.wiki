@@ -36,7 +36,7 @@ KENS under Windows native environment is unstable. Please, test your source code
 
 ![vs-14](http://anlab-kaist.github.io/KENSv3/img/vs-14.png)
 
-2. Build and run to run debugger
+2. Build and run debugger
 
 ![vs-15](http://anlab-kaist.github.io/KENSv3/img/vs-15.png)
 
