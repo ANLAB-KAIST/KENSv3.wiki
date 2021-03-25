@@ -1,7 +1,7 @@
 
 ## Average Source Lines of Code
 
-> Note: measureed by [CLOC](http://cloc.sourceforge.net)
+> Note: measured by [CLOC](http://cloc.sourceforge.net)
 
 
 |             | Code   | Blank | Comment  |
