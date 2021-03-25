@@ -26,3 +26,4 @@ Welcome to the KENSv3 wiki!
 
 - [API Documentation](http://anlab-kaist.github.io/KENSv3/doc/)
 - [Statistics](https://github.com/ANLAB-KAIST/KENSv3/wiki/Misc:-Statistics)
+- [KENSv2 Paper](https://dl.acm.org/doi/10.1145/2676723.2677304)
