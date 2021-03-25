@@ -5,7 +5,7 @@
 >
 > - LoC is measured by [CLOC](https://github.com/AlDanial/cloc)
 > - Numbers in parentheses are increments.
-> - Duration: 2017-2020
+> - Duration: 2016-2020
 
 |             | \# of Samples | Code            | Blank          | Comment        |
 | ----------- | :-----------: | --------------: | -------------: | -------------: |
