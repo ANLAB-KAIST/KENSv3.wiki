@@ -1,0 +1,1 @@
+[`TCPAssignment::systemCallback`]() method does not have a return value. Therefore, you must use a [`returnSystemCall`]() method. It is because not all system calls are able to return immediately. Accept  system calls, for example, need to be blocked until a new connection setup. Note that you should have to store system call’s UUID to return it later.
