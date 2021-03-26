@@ -6,8 +6,8 @@ Welcome to the KENSv3 wiki!
 
 |                       |  Supported Environments        |
 | --------------------- | ------------------------------ |
-| Windows (x64)   | [CLI (unstable)](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-CLI-(Windows)) , [Visual Studio (unstable)](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio)     |
-| Windows + WSL (x64)   | [CLI](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-CLI-(Windows-WSL)) , [Visual Studio](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio-(WSL))     |
+| Windows (x64)   | [CLI (unstable)](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-CLI-(Windows)) , [Visual Studio (unstable)](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio), [Visual Studio Code (unstable)](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio-Code)         |
+| Windows + WSL (x64)   | [CLI](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-CLI-(Windows-WSL)) , [Visual Studio](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio-(WSL)), [Visual Studio Code](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio-Code)     |
 | macOS (x64, aarch64)  | [CLI](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-CLI-(macOS)), [Xcode](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Xcode), [Visual Studio Code](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio-Code)             |
 | Linux (x64)           | [CLI](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-CLI-(Linux)), [Visual Studio Code](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio-Code), [IDE (unofficial)](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html#extra-generators)  |
 | Docker (x64)          | [CLI](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Docker)                        |
