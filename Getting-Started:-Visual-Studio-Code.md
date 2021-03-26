@@ -25,6 +25,11 @@
 3. Go to CMake menu
 ![vscode-1](http://anlab-kaist.github.io/KENSv3/img/vscode-1.png)
 4. Configure CMake project
+
+> Note
+>
+> You may have to select a kit for CMake. Try [Unspecified] first, and specify a compiler if there is an error.
+
 ![vscode-2](http://anlab-kaist.github.io/KENSv3/img/vscode-2.png)
 ![vscode-3](http://anlab-kaist.github.io/KENSv3/img/vscode-3.png)
 5. Select and right click target to build
@@ -35,4 +40,8 @@
 
 
 
+## Troubleshooting
+
+- [VSCode CMake Tools Troubleshoot](https://github.com/microsoft/vscode-cmake-tools/blob/develop/docs/troubleshoot.md)
+ - Try "Reset CMake Tools extension state" section
 
