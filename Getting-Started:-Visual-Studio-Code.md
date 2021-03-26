@@ -26,7 +26,7 @@
 ![vscode-1](http://anlab-kaist.github.io/KENSv3/img/vscode-1.png)
 4. Configure CMake project
 
-> Note
+> **Note**
 >
 > You may have to select a kit for CMake. Try [Unspecified] first, and specify a compiler if there is an error.
 
