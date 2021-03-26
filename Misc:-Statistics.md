@@ -1,7 +1,7 @@
 
 ## Average Source Lines of Code
 
-> Note
+> **Note**
 >
 > - LoC is measured by [CLOC](https://github.com/AlDanial/cloc)
 > - Numbers in parentheses are increments.
