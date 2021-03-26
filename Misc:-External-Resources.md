@@ -12,7 +12,7 @@
 
 ## Linux Manuals
 
-> Note
+> **Note**
 >
 > - (2): system calls
 > - (3): library functions
