@@ -28,8 +28,6 @@
 ![vscode-2](http://anlab-kaist.github.io/KENSv3/img/vscode-2.png)
 ![vscode-3](http://anlab-kaist.github.io/KENSv3/img/vscode-3.png)
 5. Select and right click target to build
-![vscode-4](http://anlab-kaist.github.io/KENSv3/img/vscode-4.png)
-
 6. Build or run selected target
 
 ![vscode-5](http://anlab-kaist.github.io/KENSv3/img/vscode-5.png)
