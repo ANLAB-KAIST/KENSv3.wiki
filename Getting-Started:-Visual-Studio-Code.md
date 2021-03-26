@@ -43,5 +43,5 @@
 ## Troubleshooting
 
 - [VSCode CMake Tools Troubleshoot](https://github.com/microsoft/vscode-cmake-tools/blob/develop/docs/troubleshoot.md)
- - Try "Reset CMake Tools extension state" section
+  - Try "Reset CMake Tools extension state" section
 
