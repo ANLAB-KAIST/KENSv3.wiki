@@ -22,6 +22,14 @@ Welcome to the KENSv3 wiki!
 - [[Part IV: Congestion Control]]
 
 
+## Tips
+
+- [Managing File Descriptors](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Managing-File-Descriptors)
+- [Returning a System Call](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Returning-a-System-Call)
+- [Sending and Receiving a Packet](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Sending-and-Receiving-a-Packet)
+- [Retrieving Route Information](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Retrieving-Route-Information)
+- [Using Timer](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Using-Timer)
+
 ## Resources
 
 - [API Documentation](http://anlab-kaist.github.io/KENSv3/doc/)
