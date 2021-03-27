@@ -18,15 +18,14 @@
 > - (3): library functions
 > - (7): conventions and miscellany
 
-- TCP/IP: [tcp(7)](https://linux.die.net/man/7/tcp), [ip(7)](https://linux.die.net/man/7/ip), [socket(7)](https://linux.die.net/man/7/socket)
-- socket: [socket(2)](https://linux.die.net/man/2/socket). [socket(3)](https://linux.die.net/man/3/socket)
-- connect: [connect(2)](https://linux.die.net/man/2/connect), [connect(3)](https://linux.die.net/man/3/connect)
-- bind: [bind(2)](https://linux.die.net/man/2/bind), [bind(3)](https://linux.die.net/man/3/bind)
-- listen: [listen(2)](https://linux.die.net/man/2/listen), [listen(3)](https://linux.die.net/man/3/listen)
-- accept: [accept(2)](https://linux.die.net/man/2/accept), [accept(3)](https://linux.die.net/man/3/accept)
-- read: [read(2)](https://linux.die.net/man/2/read), [read(3)](https://linux.die.net/man/3/read), [recv(2)](https://linux.die.net/man/2/recv), [recv(3)](https://linux.die.net/man/3/recv) 
-- write: [write(2)](https://linux.die.net/man/2/write), [write(3)](https://linux.die.net/man/3/write), [send(2)](https://linux.die.net/man/2/send), [send(3)](https://linux.die.net/man/3/send)
-- close: [close(2)](https://linux.die.net/man/2/close), [close(3)](https://linux.die.net/man/3/close)
-- getsockname: [getsockname(2)](https://linux.die.net/man/2/getsockname), [getsockname(3)](https://linux.die.net/man/3/getsockname)
-- getpeername: [getpeername(2)](https://linux.die.net/man/2/getpeername), [getpeername(3)](https://linux.die.net/man/3/getpeername)
-
+- TCP/IP: [tcp(7)](https://man7.org/linux/man-pages/man7/tcp.7.html), [ip(7)](https://man7.org/linux/man-pages/man7/ip.7.html), [socket(7)](https://man7.org/linux/man-pages/man7/socket.7.html)
+- socket: [socket(2)](https://man7.org/linux/man-pages/man2/socket.2.html). [socket(3)](https://man7.org/linux/man-pages/man3/socket.3.html)
+- connect: [connect(2)](https://man7.org/linux/man-pages/man2/connect.2.html), [connect(3)](https://man7.org/linux/man-pages/man3/connect.3.html)
+- bind: [bind(2)](https://man7.org/linux/man-pages/man2/bind.2.html), [bind(3)](https://man7.org/linux/man-pages/man3/bind.3.html)
+- listen: [listen(2)](https://man7.org/linux/man-pages/man2/listen.2.html), [listen(3)](https://man7.org/linux/man-pages/man3/listen.3.html)
+- accept: [accept(2)](https://man7.org/linux/man-pages/man2/accept.2.html), [accept(3)](https://man7.org/linux/man-pages/man3/accept.3.html)
+- read: [read(2)](https://man7.org/linux/man-pages/man2/read.2.html), [read(3)](https://man7.org/linux/man-pages/man3/read.3.html), [recv(2)](https://man7.org/linux/man-pages/man2/recv.2.html), [recv(3)](https://man7.org/linux/man-pages/man3/recv.3.html) 
+- write: [write(2)](https://man7.org/linux/man-pages/man2/write.2.html), [write(3)](https://man7.org/linux/man-pages/man3/write.3.html), [send(2)](https://man7.org/linux/man-pages/man2/send.2.html), [send(3)](https://man7.org/linux/man-pages/man3/send.3.html)
+- close: [close(2)](https://man7.org/linux/man-pages/man2/close.2.html), [close(3)](https://man7.org/linux/man-pages/man3/close.3.html)
+- getsockname: [getsockname(2)](https://man7.org/linux/man-pages/man2/getsockname.2.html), [getsockname(3)](https://man7.org/linux/man-pages/man3/getsockname.3.html)
+- getpeername: [getpeername(2)](https://man7.org/linux/man-pages/man2/getpeername.2.html), [getpeername(3)](https://man7.org/linux/man-pages/man3/getpeername.3.html)
