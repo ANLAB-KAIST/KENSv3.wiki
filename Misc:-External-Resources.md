@@ -21,7 +21,7 @@
 - TCP/IP: [tcp(7)](https://man7.org/linux/man-pages/man7/tcp.7.html), [ip(7)](https://man7.org/linux/man-pages/man7/ip.7.html), [socket(7)](https://man7.org/linux/man-pages/man7/socket.7.html)
 - socket: [socket(2)](https://man7.org/linux/man-pages/man2/socket.2.html). [socket(3)](https://man7.org/linux/man-pages/man3/socket.3p.html)
 - connect: [connect(2)](https://man7.org/linux/man-pages/man2/connect.2.html), [connect(3)](https://man7.org/linux/man-pages/man3/connect.3p.html)
-- bind: [bind(2)](https://man7.org/linux/man-pages/man2/bind.2.html), [bind(3)](https://man7.org/linux/man-pages/man3/bind.3.html)
+- bind: [bind(2)](https://man7.org/linux/man-pages/man2/bind.2.html), [bind(3)](https://man7.org/linux/man-pages/man3/bind.3p.html)
 - listen: [listen(2)](https://man7.org/linux/man-pages/man2/listen.2.html), [listen(3)](https://man7.org/linux/man-pages/man3/listen.3p.html)
 - accept: [accept(2)](https://man7.org/linux/man-pages/man2/accept.2.html), [accept(3)](https://man7.org/linux/man-pages/man3/accept.3p.html)
 - read: [read(2)](https://man7.org/linux/man-pages/man2/read.2.html), [read(3)](https://man7.org/linux/man-pages/man3/read.3p.html), [recv(2)](https://man7.org/linux/man-pages/man2/recv.2.html), [recv(3)](https://man7.org/linux/man-pages/man3/recv.3p.html) 
