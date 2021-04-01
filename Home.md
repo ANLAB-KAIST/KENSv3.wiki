@@ -27,7 +27,7 @@ Welcome to the KENSv3 wiki!
 - [Managing File Descriptors](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Managing-File-Descriptors)
 - [Returning a System Call](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Returning-a-System-Call)
 - [Sending and Receiving a Packet](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Sending-and-Receiving-a-Packet)
-- [Retrieving Route Information](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Retrieving-Route-Information)
+- [Figuring out the Source IP Address](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Retrieving-Route-Information)
 - [Using Timer](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Using-Timer)
 - [Networking Utilities](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Networking-Utilities)
 
