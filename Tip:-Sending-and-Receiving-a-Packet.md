@@ -38,5 +38,7 @@ void TCPAssignment::packetArrived(std::string fromModule, Packet &&packet) {
 ```
 
 You can safely assume that the KENS IP layer computes the IP checksum and only transfers correctly formed packets.
-You can extract data from the received packet via [`class Packet`](http://anlab-kaist.github.io/KENSv3/doc/class_e_1_1_packet.html) interfaces. For example, you can read its raw data from 0 to 16 by calling the `readData` method. Note that after handling the received packet, you may have to return a blocked system call as described in a previous section.
+You can extract data from the received packet via [`class Packet`](http://anlab-kaist.github.io/KENSv3/doc/class_e_1_1_packet.html) interfaces. For example, you can read its raw data from 0 to 16 by calling the `readData` method.
+
+Depending on the received packet, you may have to return a blocked system call.
 
