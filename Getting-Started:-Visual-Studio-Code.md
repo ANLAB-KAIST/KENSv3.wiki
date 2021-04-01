@@ -44,4 +44,5 @@
 
 - [VSCode CMake Tools Troubleshoot](https://github.com/microsoft/vscode-cmake-tools/blob/develop/docs/troubleshoot.md)
   - Try "Reset CMake Tools extension state" section
-
+- [Intellisense C++17 Configuration](https://code.visualstudio.com/docs/cpp/config-msvc#_cc-configurations)
+  - Set `cppStandard` to `c++17`
