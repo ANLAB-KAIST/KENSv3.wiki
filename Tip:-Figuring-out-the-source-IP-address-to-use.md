@@ -24,7 +24,7 @@ ipv4_t ip = /* some IP address */ ;
 std::optional<mac_t> mac = getARPTable(ip); // retrieve MAC address
 ```
 
-## Retrieve port information
+## Retrieve the source IP address from the NIC port
 You can retrieve a specific port's IP and MAC addresses. Check [std::optional](https://en.cppreference.com/w/cpp/utility/optional) to learn how to use a return value.
 
 ```c++
