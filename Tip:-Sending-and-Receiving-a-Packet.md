@@ -1,4 +1,4 @@
-In KENS, there are [sendPacket](http://anlab-kaist.github.io/KENSv3/doc/class_e_1_1_host_module.html) and [packetArrived](http://anlab-kaist.github.io/KENSv3/doc/class_e_1_1_host_module.html) methods to send and receive packets. There is a `packetArrived` method in `TCPAssignment.cpp`.
+In KENS, there are [sendPacket](http://anlab-kaist.github.io/KENSv3/doc/class_e_1_1_host_module.html) and [packetArrived](http://anlab-kaist.github.io/KENSv3/doc/class_e_1_1_host_module.html) methods to send and receive [packets](http://anlab-kaist.github.io/KENSv3/doc/class_e_1_1_packet.html). There is a `packetArrived` method in `TCPAssignment.cpp`.
 
 ```c++
 void TCPAssignment::packetArrived(std::string fromModule, Packet &&packet) {
