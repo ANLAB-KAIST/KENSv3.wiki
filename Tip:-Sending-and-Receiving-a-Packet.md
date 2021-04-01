@@ -1,6 +1,4 @@
-In KENS, the TCP layer calls [sendPacket](http://anlab-kaist.github.io/KENSv3/doc/class_e_1_1_host_module.html) to send a packet down to the IP layer.
-
-Sending a packet uses the sendPacket method. It receives a packet object to send and transfers it to the next module. In KENS, `"IPv4"` is the only next module, so you can safely set the toModule parameter to `"IPv4"`.
+In KENS, the TCP layer calls [sendPacket](http://anlab-kaist.github.io/KENSv3/doc/class_e_1_1_host_module.html) to send a packet down to the IP layer. It receives a packet object to send and transfers it to the next module. In KENS, `"IPv4"` is the only next module, so you can safely set the toModule parameter to `"IPv4"`.
 
 We strongly recommend you to use R-value for sending packets. This prevents reuse of  sent packets and their UUIDs. 
 
