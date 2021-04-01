@@ -29,6 +29,7 @@ Welcome to the KENSv3 wiki!
 - [Sending and Receiving a Packet](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Sending-and-Receiving-a-Packet)
 - [Retrieving Route Information](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Retrieving-Route-Information)
 - [Using Timer](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Using-Timer)
+- [Networking Utilities](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Networking-Utilities)
 
 ## Resources
 
