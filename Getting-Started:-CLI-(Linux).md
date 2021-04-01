@@ -60,11 +60,18 @@ $ ./app/kens/kens-part4-run-solution
 
 Some environment needs to specify compiler to build KENS. You can set compilers like below.
 
-#### Using GCC/G++
+#### Using GCC
  
 ```bash
 $ cmake -B build . -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++
 ```
+
+#### Using Clang
+
+```bash
+$ cmake -B build . -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++
+```
+
 
 #### Using [Ninja](https://ninja-build.org) Build
  
