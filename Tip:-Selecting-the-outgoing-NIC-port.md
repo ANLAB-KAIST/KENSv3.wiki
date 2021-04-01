@@ -1,4 +1,4 @@
-When sending out a packet, the TCP layer has to figure out its own source IP address. A host may have multiple IP addresses. For example, if an end-host has an Ethernet NIC and a WiFi NIC, it has two IP addresses, each corresponding to a NIC, respsectively.
+When sending out a packet, the TCP layer has to figure out its own source IP address, because a host may have multiple IP addresses. For example, if an end-host has an Ethernet NIC and a WiFi NIC, it has two IP addresses, each corresponding to a NIC, respsectively.
 In such a case, the TCP layer needs to choose, among the two IP addresses, which IP address to use as the source IP address for outgoing packets.  Given a destination address, the IP layer decides which outgoing NIC port to use, depending on the routing table. 
  
 In KENS, you do not need to implement an IP layer routing protocol or set up routing manually.
