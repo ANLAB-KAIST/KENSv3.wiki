@@ -58,7 +58,7 @@ $ ./app/kens/kens-part4-run-solution
 
 ### Specifying compiler
 
-Some environment needs to specify compiler to build KENS. You can set compilers like below.
+Some environments needs to specify compiler to build KENS. You can set compilers like below.
 
 #### Using GCC
  
