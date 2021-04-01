@@ -22,7 +22,7 @@ $ cd build
 ```
 5. Build
 ```
-$ cmake --build .
+$ cmake --build . --config RelWithDebInfo
 ```
 
 ## Test
