@@ -6,7 +6,7 @@ KENS offers [networking utility functions](http://anlab-kaist.github.io/KENSv3/d
 It receives `source` and `dest` IPs to construct pseudo header. 
 
 
-## INT-array conversion
+## Integer-Array conversion
 
 KENS's `ipv4_t` and `mac_t` are just aliases of `std::array`.
 You can use `arrayToUINT64` and `UINT64ToArray` functions to convert between `uint64_t` and the address types.
