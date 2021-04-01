@@ -9,7 +9,7 @@ It receives `source` and `dest` IPs to construct pseudo header.
 ## INT-array conversion
 
 KENS's `ipv4_t` and `mac_t` are just aliases of `std::array`.
-You can use `arrayToUINT64` and `UINT64ToArray` functions to convert between `uint64_t` and the addresses.
+You can use `arrayToUINT64` and `UINT64ToArray` functions to convert between `uint64_t` and the address types.
 
 ### Example
 
