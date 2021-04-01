@@ -27,7 +27,7 @@ Packet pkt3 = pkt;          // copying pkt. pkt3 has same UUID
 
 ## Receiving a Packet
 
-When a packet arrives, the IP layer calls [packetArrived](http://anlab-kaist.github.io/KENSv3/doc/class_e_1_1_host_module.html) methods in `TCPAssignment.cpp`.
+When a packet arrives at the IP layer, the IP layer calls [packetArrived](http://anlab-kaist.github.io/KENSv3/doc/class_e_1_1_host_module.html) methods in `TCPAssignment.cpp`.
 
 ```c++
 void TCPAssignment::packetArrived(std::string fromModule, Packet &&packet) {
@@ -37,7 +37,6 @@ void TCPAssignment::packetArrived(std::string fromModule, Packet &&packet) {
 }
 ```
 
-Every correct formed packet is transferred to this method. You can extract data from the received packet via Packet interfaces. For example, you can read its raw data from 0 to 16 by calling `readData` method. Note that after handling the received packet, you may have to return a blocked system call as described in a previous section.
-
-Sending a packet uses the sendPacket method. It receives a packet object to send and transfers it to the next module. In KENS, `"IPv4"` is the only next module, so you can safely set the toModule parameter to `"IPv4"`.
+You can safely assume that the KENS IP layer computes the IP checksum and only transfers correct formed packets.
+You can extract data from the received packet via [`class Packet`](http://anlab-kaist.github.io/KENSv3/doc/class_e_1_1_host_module.html) interfaces. For example, you can read its raw data from 0 to 16 by calling `readData` method. Note that after handling the received packet, you may have to return a blocked system call as described in a previous section.
 
