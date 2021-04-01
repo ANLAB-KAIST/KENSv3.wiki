@@ -1,4 +1,4 @@
-KENS offers [networking utility functions](http://anlab-kaist.github.io/KENSv3/doc/class_e_1_1_network_util.html) for easy development.
+KENS offers [networking utility functions](http://anlab-kaist.github.io/KENSv3/doc/class_e_1_1_network_util.html) to ease development.
 
 ## TCP Checksum Calculation
 
