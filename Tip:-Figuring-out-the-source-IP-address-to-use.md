@@ -31,7 +31,7 @@ You can retrieve a specific port's IP and MAC addresses. Check [std::optional](h
 
 ```c++
 // Inside TCPAssignment class
-int port = /* NIC port number */
+int port = /* NIC port number */ ;
 std::optional<ipv4_t> ip = this->getHost()->getIPAddr(port); // retrieve the source IP address
 std::optional<mac_t> mac = this->getHost()->getMACAddr(port); // retrieve the source MAC address; used only in the IP layer
 
