@@ -45,5 +45,5 @@ The overall KENS architecture is in the figure below. You only implement specifi
 https://github.com/ANLAB-KAIST/KENSv3/wiki
 
 
-![KENS architecture](https://anlab-kaist.github.io/img/kens-arch.svg)
+![KENS architecture](https://anlab-kaist.github.io/KENSv3/img/kens-arch.svg)
 
