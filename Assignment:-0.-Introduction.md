@@ -79,10 +79,8 @@ void TCPAssignment::systemCallback(UUID syscallUUID, int pid, const SystemCallPa
 }
 ```
 
-
-	 		
-
 Within TCPAssignment::packetArrived() and TCPAssignment::systemCallback(), you will implement the following state transition diagram. 	
 
+![Figure 24.15](https://anlab-kaist.github.io/KENSv3/img/fig24-15.png)
 
 [1] TCP/IP Illustrated, Volume 2, Gary R. Wright and W. Richard Stevens, 1995, Addison-Wesley.
