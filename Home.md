@@ -15,9 +15,9 @@ Welcome to the KENSv3 wiki!
 
 ## Assignments
 
-- [[Assignment Intro]]
-- [[Part I: Open and Bind]]
-- [[Part II: 3-way Handshaking]]
+- [Introduction](https://github.com/ANLAB-KAIST/KENSv3/wiki/Assignment:-0.-Introduction)
+- [Part I: Basics ‒ socket(), open(), getsockname()](https://github.com/ANLAB-KAIST/KENSv3/wiki/Assignment:-1.-Basics-‒-socket(),-open(),-getsockname())
+- [Part II: 3-way Handshaking](https://github.com/ANLAB-KAIST/KENSv3/wiki/Assignment:-2.-3%E2%80%90way-Handshake)
 - [[Part III: Data Transfer]]
 - [[Part IV: Congestion Control]]
 
