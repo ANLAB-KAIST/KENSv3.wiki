@@ -44,6 +44,10 @@ $ ./app/kens/kens-part1
 $ ./app/kens/kens-part2
 $ ./app/kens/kens-part3
 $ ./app/kens/kens-part4
+$ ./app/kens/kens-part1-unreliable
+$ ./app/kens/kens-part2-unreliable
+$ ./app/kens/kens-part3-unreliable
+$ ./app/kens/kens-part4-unreliable
 ```
 
 - Running prebuilt solutions
@@ -52,6 +56,10 @@ $ ./app/kens/kens-part1-run-solution
 $ ./app/kens/kens-part2-run-solution 
 $ ./app/kens/kens-part3-run-solution 
 $ ./app/kens/kens-part4-run-solution 
+$ ./app/kens/kens-part1-unreliable-run-solution 
+$ ./app/kens/kens-part2-unreliable-run-solution 
+$ ./app/kens/kens-part3-unreliable-run-solution 
+$ ./app/kens/kens-part4-unreliable-run-solution 
 ```
 
 ## Troubleshooting
