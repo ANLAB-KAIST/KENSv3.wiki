@@ -41,6 +41,10 @@ $ app\kens\Debug\kens-part4-unreliable.exe
 
 - Running prebuilt solutions
 ```cmd
+$ app\kens\Debug\kens-part1-run-solution.exe
+$ app\kens\Debug\kens-part2-run-solution.exe 
+$ app\kens\Debug\ens-part3-run-solution.exe
+$ app\kens\Debug\/kens-part4-run-solution.exe
 $ app\kens\Debug\kens-part1-unreliable-run-solution.exe
 $ app\kens\Debug\kens-part2-unreliable-run-solution.exe 
 $ app\kens\Debug\ens-part3-unreliable-run-solution.exe
