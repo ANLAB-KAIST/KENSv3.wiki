@@ -1,4 +1,4 @@
-Each test cases generates pcap files for debugging.
+Each test case generates pcap files for debugging.
 You can use them for debugging.
 
 ## Wireshark
