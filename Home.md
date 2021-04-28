@@ -30,7 +30,7 @@ Welcome to the KENSv3 wiki!
 - [Figuring out the Source IP Address to Use](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Figuring-out-the-source-IP-address-to-use)
 - [Using a Timer](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Using-a-Timer)
 - [Networking Utilities](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Networking-Utilities)
-
+- [Using pcap files](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Using-pcap-files)
 ## Resources
 
 - [API Documentation](http://anlab-kaist.github.io/KENSv3/doc/)
