@@ -29,25 +29,25 @@ $ cmake --build .
 
 - Running parts
 ```cmd
-$ app\kens\Debug\kens-part1.exe
-$ app\kens\Debug\kens-part2.exe
-$ app\kens\Debug\kens-part3.exe
-$ app\kens\Debug\kens-part4.exe
-$ app\kens\Debug\kens-part1-unreliable.exe
-$ app\kens\Debug\kens-part2-unreliable.exe
-$ app\kens\Debug\kens-part3-unreliable.exe
-$ app\kens\Debug\kens-part4-unreliable.exe
+$ app\kens\Debug\part1.exe
+$ app\kens\Debug\part2.exe
+$ app\kens\Debug\part3.exe
+$ app\kens\Debug\part4.exe
+$ app\kens\Debug\part1-unreliable.exe
+$ app\kens\Debug\part2-unreliable.exe
+$ app\kens\Debug\part3-unreliable.exe
+$ app\kens\Debug\part4-unreliable.exe
 ```
 
 - Running prebuilt solutions
 ```cmd
-$ app\kens\Debug\kens-part1-run-solution.exe
-$ app\kens\Debug\kens-part2-run-solution.exe 
-$ app\kens\Debug\ens-part3-run-solution.exe
-$ app\kens\Debug\/kens-part4-run-solution.exe
-$ app\kens\Debug\kens-part1-unreliable-run-solution.exe
-$ app\kens\Debug\kens-part2-unreliable-run-solution.exe 
-$ app\kens\Debug\ens-part3-unreliable-run-solution.exe
-$ app\kens\Debug\/kens-part4-unreliable-run-solution.exe
+$ app\kens\Debug\part1-run-solution.exe
+$ app\kens\Debug\part2-run-solution.exe 
+$ app\kens\Debug\part3-run-solution.exe
+$ app\kens\Debug\part4-run-solution.exe
+$ app\kens\Debug\part1-unreliable-run-solution.exe
+$ app\kens\Debug\part2-unreliable-run-solution.exe 
+$ app\kens\Debug\part3-unreliable-run-solution.exe
+$ app\kens\Debug\part4-unreliable-run-solution.exe
 ```
 
