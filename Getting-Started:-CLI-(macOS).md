@@ -32,26 +32,26 @@ $ make -j$(nproc)
 
 - Running parts
 ```bash
-$ ./app/kens/kens-part1
-$ ./app/kens/kens-part2
-$ ./app/kens/kens-part3
-$ ./app/kens/kens-part4
-$ ./app/kens/kens-part1-unreliable
-$ ./app/kens/kens-part2-unreliable
-$ ./app/kens/kens-part3-unreliable
-$ ./app/kens/kens-part4-unreliable
+$ ./app/kens/part1
+$ ./app/kens/part2
+$ ./app/kens/part3
+$ ./app/kens/part4
+$ ./app/kens/part1-unreliable
+$ ./app/kens/part2-unreliable
+$ ./app/kens/part3-unreliable
+$ ./app/kens/part4-unreliable
 ```
 
 - Running prebuilt solutions
 ```bash
-$ ./app/kens/kens-part1-run-solution 
-$ ./app/kens/kens-part2-run-solution 
-$ ./app/kens/kens-part3-run-solution 
-$ ./app/kens/kens-part4-run-solution 
-$ ./app/kens/kens-part1-unreliable-run-solution 
-$ ./app/kens/kens-part2-unreliable-run-solution 
-$ ./app/kens/kens-part3-unreliable-run-solution 
-$ ./app/kens/kens-part4-unreliable-run-solution 
+$ ./app/kens/part1-run-solution 
+$ ./app/kens/part2-run-solution 
+$ ./app/kens/part3-run-solution 
+$ ./app/kens/part4-run-solution 
+$ ./app/kens/part1-unreliable-run-solution 
+$ ./app/kens/part2-unreliable-run-solution 
+$ ./app/kens/part3-unreliable-run-solution 
+$ ./app/kens/part4-unreliable-run-solution 
 ```
 
 
