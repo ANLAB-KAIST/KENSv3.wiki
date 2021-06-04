@@ -48,6 +48,7 @@ $ ./app/kens/kens-part1-unreliable
 $ ./app/kens/kens-part2-unreliable
 $ ./app/kens/kens-part3-unreliable
 $ ./app/kens/kens-part4-unreliable
+$ ./app/routing/routing-all
 ```
 
 - Running prebuilt solutions
