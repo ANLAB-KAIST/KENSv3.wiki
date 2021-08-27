@@ -115,3 +115,23 @@ The portCost() call receives a port number from your RIP implementation. It shou
 ## Testing
 
 The testing script is in `testrouting.cpp`.  It includes network topologies in the following figures.
+
+### RoutingEnvRipTwoNodes / RoutingEnvCustomTwoNodes
+
+[test-routing-1.png](images/test-routing-1.png)
+
+### RoutingEnvRip1 / RoutingEnvCustom1
+
+[test-routing-2.png](images/test-routing-2.png)
+
+### RoutingEnvRip2 / RoutingEnvCustom2
+
+[test-routing-3.png](images/test-routing-3.png)
+
+### RoutingEnvRip3 / RoutingEnvCustom3
+
+[test-routing-4.png](images/test-routing-4.png)
+
+### RoutingEnvRip4 / RoutingEnvCustom4
+
+[test-routing-5.png](images/test-routing-5.png)
