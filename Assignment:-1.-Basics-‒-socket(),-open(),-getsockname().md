@@ -59,10 +59,9 @@ void TCPAssignment::systemCallback(UUID syscallUUID, int pid,
 
 This assignment is to build the bare minimum of the transport layer, namely create data structures, assign parameter values to the correct data structure fields, and return correct values. The testing code will call those APIs and check to see the return values are correct.  It is not easy to check if the internals of your code are correct.  They will be tested more rigorously in part 3 and 4.  So we recommend you to take a look at the test code in part 3 and 4 in advance and design your data structures accordingly.
 
-
 In part 1 and 2, you build your own TCP layer below the socket API.  You will implement the functions listed above. The skeletal code is in TCPAssignment.cpp.
 
-The goal here is to implement the following parts in `TCPAssignment.cpp` and run `testopen.cpp` and `testbind.cpp` successfully.
+**The goal here is to implement the following parts in `TCPAssignment.cpp` and run `testopen.cpp` and `testbind.cpp` successfully.**
 
 ## Socket Function
 
@@ -97,7 +96,7 @@ The testing code in `testopen.cpp` calls `socket()` many times and checks if the
 ```
 
 The `bind()` call receives 3 parameters from the application layer. Now it should assign an address to the socket. More details about the socket call are described https://linux.die.net/man/2/bind  and https://linux.die.net/man/3/bind .
-In KENS, you need to implement only `sockaddr_in` type for sockaddr.
+In KENS, you need to implement only [`sockaddr_in`](https://linux.die.net/man/7/ip) type for sockaddr.
 
 ```c++
 struct sockaddr_in {
