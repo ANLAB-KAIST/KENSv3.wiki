@@ -13,7 +13,7 @@ Use the `getRoutingTable` method to determine which NIC port to use for a specif
 ```c++
 // Inside TCPAssignment class
 ipv4_t ip = /* destination IP address */ ;
-int port = this->getHost()->getRoutingTable(ip); // retrieve NIC port
+int port = getRoutingTable(ip); // retrieve NIC port
 
 ```
 
@@ -23,7 +23,7 @@ Look up the ARP table to obtain a MAC address for an IP address. Check [std::opt
 ```c++
 // Inside TCPAssignment class
 ipv4_t ip = /* some IP address */ ;
-std::optional<mac_t> mac = this->getHost()->getARPTable(ip); // retrieve MAC address
+std::optional<mac_t> mac = getARPTable(ip); // retrieve MAC address
 ```
 
 ## Retrieve the source IP address from the NIC port
@@ -32,7 +32,7 @@ You can retrieve a specific port's IP and MAC addresses. Check [std::optional](h
 ```c++
 // Inside TCPAssignment class
 int port = /* NIC port number */ ;
-std::optional<ipv4_t> ip = this->getHost()->getIPAddr(port); // retrieve the source IP address
-std::optional<mac_t> mac = this->getHost()->getMACAddr(port); // retrieve the source MAC address; used only in the IP layer
+std::optional<ipv4_t> ip = getIPAddr(port); // retrieve the source IP address
+std::optional<mac_t> mac = getMACAddr(port); // retrieve the source MAC address; used only in the IP layer
 
 ```
