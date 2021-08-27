@@ -20,7 +20,7 @@ Welcome to the KENSv3 wiki!
 - [Introduction](https://github.com/ANLAB-KAIST/KENSv3/wiki/Assignment:-0.-Introduction)
 - [Part I: Basics ‒ socket(), open(), getsockname()](https://github.com/ANLAB-KAIST/KENSv3/wiki/Assignment:-1.-Basics-‒-socket(),-open(),-getsockname())
 - [Part II: 3-way Handshaking](https://github.com/ANLAB-KAIST/KENSv3/wiki/Assignment:-2.-3%E2%80%90way-Handshake)
-- [[Part III: Data Transfer]]
+- [Part III: Data Transfer](https://github.com/ANLAB-KAIST/KENSv3/wiki/Assignment:-3.-Reliable-Data-Transfer)
 - [[Part IV: Congestion Control]]
 
 
