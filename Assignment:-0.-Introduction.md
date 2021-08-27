@@ -42,12 +42,11 @@ void TCPAssignment::packetArrived(std::string fromModule, Packet &&packet) {
 
 3. When a timer expires, just as in 1. a timer callback is called.
 
-
-The overall KENS architecture is in the figure below. You only implement specific APIs in the given TCPAssignment.cpp file.  You do not write your application code, IP layer code, nor the counterpart ("adversary").  No need to even write main().  The build process differs from platform to platform.  Please follow instructions in "Getting Started "at: 
+The overall KENS architecture is in the figure below. You only implement specific APIs in the given TCPAssignment.cpp file.  You do not write your application code, IP layer code, nor the counterpart (“adversary”).  No need to even write main().  The build process differs from platform to platform.  Please follow instructions in “Getting Started “at: 
 https://github.com/ANLAB-KAIST/KENSv3/wiki
 
 
-![KENS architecture](https://anlab-kaist.github.io/KENSv3/img/kens-arch.svg)
+![KENS architecture](images/kens-arch.svg)
 
 ## A First Step to Build Your Own TCP
 
