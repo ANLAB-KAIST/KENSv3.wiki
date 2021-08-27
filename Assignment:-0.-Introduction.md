@@ -46,7 +46,7 @@ The overall KENS architecture is in the figure below. You only implement specifi
 https://github.com/ANLAB-KAIST/KENSv3/wiki
 
 
-![KENS architecture](images/kens-arch.svg)
+![KENS architecture](images/kens-arch.png)
 
 ## A First Step to Build Your Own TCP
 
