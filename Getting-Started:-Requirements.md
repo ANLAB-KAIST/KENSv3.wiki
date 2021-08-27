@@ -1,6 +1,13 @@
+## Operating System and Distro
+
+- Recommended: Ubuntu 18.04, Ubuntu 20.04
+- Okay: Other Linux distros, macOS, Windows + WSL2
+- Might Okay: Windows Native (MSVC)
+
+
 ## Compiler
 
-KENS 3.1 requires [C++17](https://en.cppreference.com/w/cpp/17).
+KENS 3.1 and higher requires [C++17](https://en.cppreference.com/w/cpp/17).
 
 | Environment | Compiler Support                                            |
 | ----------- |------------------------------------------------------------ |
