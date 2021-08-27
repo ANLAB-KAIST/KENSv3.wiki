@@ -10,7 +10,7 @@ As we have covered in the lectures, TCP connection setup is done via 3-way hands
     break;
 ```
 
-The `connect()` call receives 3 parameters from the application layer. It connects the file descriptor to the address specified by `addr`. More details about the socket call are described https://linux.die.net/man/2/connect and https://linux.die.net/man/3/connect.
+The `connect()` call receives 3 parameters from the application layer. It connects the file descriptor to the address specified by `addr`. More details about the socket call are described https://man7.org/linux/man-pages/man2/connect.2.html and https://man7.org/linux/man-pages/man3/connect.3p.html.
 
 ### Listen Function
 
@@ -21,7 +21,7 @@ The `connect()` call receives 3 parameters from the application layer. It connec
     break;
 ```
 
-The `listen()` call receives 2 parameters from the application layer. It marks the socket as a passive socket, that is, as a socket that will be used to accept incoming connection requests using accept. KENS requires you to implement the backlog parameter. It  defines the maximum length to which the queue of pending connections for `sockfd` may grow. More details about the socket call are described https://linux.die.net/man/2/listen and https://linux.die.net/man/3/listen. 
+The `listen()` call receives 2 parameters from the application layer. It marks the socket as a passive socket, that is, as a socket that will be used to accept incoming connection requests using accept. KENS requires you to implement the backlog parameter. It  defines the maximum length to which the queue of pending connections for `sockfd` may grow. More details about the socket call are described https://man7.org/linux/man-pages/man2/listen.2.html and https://man7.org/linux/man-pages/man3/listen.3p.html . 
 
 
 > **Caution*
@@ -42,7 +42,7 @@ The `listen()` call receives 2 parameters from the application layer. It marks t
 ```
 
 
-The `accept()` call receives 3 parameters from the application layer. It extracts the first connection on the queue of pending connections. It creates and returns a new file descriptor for the connection. It also fills the address parameter with connecting client’s information.  More details about the socket call are described https://linux.die.net/man/2/accept and https://linux.die.net/man/3/accept . 
+The `accept()` call receives 3 parameters from the application layer. It extracts the first connection on the queue of pending connections. It creates and returns a new file descriptor for the connection. It also fills the address parameter with connecting client’s information.  More details about the socket call are described https://man7.org/linux/man-pages/man2/accept.2.html and https://man7.org/linux/man-pages/man3/accept.3p.html . 
 
 
 
@@ -54,7 +54,7 @@ The `accept()` call receives 3 parameters from the application layer. It extract
     break;
 ```
 
-The `close()` call receives a parameter from the application layer. It closes the file descriptor’s connection and deallocates the file descriptor.  More details about the socket call are described https://linux.die.net/man/2/close and https://linux.die.net/man/3/close. 
+The `close()` call receives a parameter from the application layer. It closes the file descriptor’s connection and deallocates the file descriptor.  More details about the socket call are described https://man7.org/linux/man-pages/man2/close.2.html and https://man7.org/linux/man-pages/man3/close.3p.html .
 
 ## Tips
 

@@ -72,7 +72,7 @@ In part 1 and 2, you build your own TCP layer below the socket API.  You will im
     break;
 ```
 
-The `socket()` call receives 3 parameters from the application layer. Now it should create a file descriptor and store the domain and the protocol in the data structure indexed by the file descriptor. It returns the file descriptor. More details about the socket call are described at:  https://linux.die.net/man/2/socket and https://linux.die.net/man/3/socket. In KENS, you need to implement only domain `AF_INET`, type `SOCK_STREAM`, and protocol `IPPROTO_TCP`.
+The `socket()` call receives 3 parameters from the application layer. Now it should create a file descriptor and store the domain and the protocol in the data structure indexed by the file descriptor. It returns the file descriptor. More details about the socket call are described at:  https://man7.org/linux/man-pages/man2/socket.2.html and https://man7.org/linux/man-pages/man3/socket.3p.html . In KENS, you need to implement only domain `AF_INET`, type `SOCK_STREAM`, and protocol `IPPROTO_TCP`.
 
 The testing code in `testopen.cpp` calls `socket()` many times and checks if the return values are correct.
 
@@ -95,8 +95,8 @@ The testing code in `testopen.cpp` calls `socket()` many times and checks if the
     break;
 ```
 
-The `bind()` call receives 3 parameters from the application layer. Now it should assign an address to the socket. More details about the socket call are described https://linux.die.net/man/2/bind  and https://linux.die.net/man/3/bind .
-In KENS, you need to implement only [`sockaddr_in`](https://linux.die.net/man/7/ip) type for sockaddr.
+The `bind()` call receives 3 parameters from the application layer. Now it should assign an address to the socket. More details about the socket call are described https://man7.org/linux/man-pages/man2/bind.2.html and https://man7.org/linux/man-pages/man3/bind.3p.html .
+In KENS, you need to implement only [`sockaddr_in`](https://man7.org/linux/man-pages/man7/ip.7.html) type for sockaddr.
 
 ```c++
 struct sockaddr_in {
@@ -123,7 +123,7 @@ The only value you should assign to sin_family is `AF_INET`.  The two fields, si
     break;
 ```
 
-The `getsockname()` call receives 3 parameters from the application layer. It should return the current address to which the socket is bound. More details about the socket call are described https://linux.die.net/man/2/getsockname  and https://linux.die.net/man/3/getsockname. As in the case of `bind()`, you need to implement only the `sockaddr_in` type for `sockaddr`.
+The `getsockname()` call receives 3 parameters from the application layer. It should return the current address to which the socket is bound. More details about the socket call are described https://man7.org/linux/man-pages/man2/getsockname.2.html and https://man7.org/linux/man-pages/man3/getsockname.3p.html . As in the case of `bind()`, you need to implement only the `sockaddr_in` type for `sockaddr`.
 
 ## Tips
 
