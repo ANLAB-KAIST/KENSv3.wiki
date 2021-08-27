@@ -22,6 +22,7 @@ Welcome to the KENSv3 wiki!
 - [Part II: 3-way Handshaking](https://github.com/ANLAB-KAIST/KENSv3/wiki/Assignment:-2.-3%E2%80%90way-Handshake)
 - [Part III: Data Transfer](https://github.com/ANLAB-KAIST/KENSv3/wiki/Assignment:-3.-Reliable-Data-Transfer)
 - [[Part IV: Congestion Control]]
+- [Routing Assignment: Distance Vector Routing](https://github.com/ANLAB-KAIST/KENSv3/wiki/Routing-Assignment:-Distance-Vector-Routing)
 
 
 ## Tips
