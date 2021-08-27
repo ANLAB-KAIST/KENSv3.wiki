@@ -1,8 +1,10 @@
 Welcome to the KENSv3 wiki!
 
-## Getting Started
+## See First
 
 [System Requirements](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Requirements)
+
+## Getting Started
 
 |                       |  Supported Environments        |
 | --------------------- | ------------------------------ |
