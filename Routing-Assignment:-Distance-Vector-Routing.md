@@ -118,20 +118,20 @@ The testing script is in `testrouting.cpp`.  It includes network topologies in t
 
 ### RoutingEnvRipTwoNodes / RoutingEnvCustomTwoNodes
 
-[test-routing-1.png](images/test-routing-1.png)
+![test-routing-1.png](images/test-routing-1.png)
 
 ### RoutingEnvRip1 / RoutingEnvCustom1
 
-[test-routing-2.png](images/test-routing-2.png)
+![test-routing-2.png](images/test-routing-2.png)
 
 ### RoutingEnvRip2 / RoutingEnvCustom2
 
-[test-routing-3.png](images/test-routing-3.png)
+![test-routing-3.png](images/test-routing-3.png)
 
 ### RoutingEnvRip3 / RoutingEnvCustom3
 
-[test-routing-4.png](images/test-routing-4.png)
+![test-routing-4.png](images/test-routing-4.png)
 
 ### RoutingEnvRip4 / RoutingEnvCustom4
 
-[test-routing-5.png](images/test-routing-5.png)
+![test-routing-5.png](images/test-routing-5.png)
