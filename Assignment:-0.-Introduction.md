@@ -54,11 +54,11 @@ In KENS we are not building the complete TCP, but a bare minimum of the protocol
 
 First, the TCP layer interacts with the application layer above and the IP layer below and its relationship is drawn in Figure 24.2 of [1].
 
-![Figure 24.2](https://anlab-kaist.github.io/KENSv3/img/fig24-2.png)
+![Figure 24.2](images/figure-24-2.png)
 
 In KENS you only need to implement only the following in KENS:
 
-![Figure KENS](https://anlab-kaist.github.io/KENSv3/img/kens-fig.svg)
+![Figure KENS](images/kens-figure.png)
 
 The corresponding part in KENS to `tcp_input` is:
 
@@ -80,6 +80,6 @@ void TCPAssignment::systemCallback(UUID syscallUUID, int pid, const SystemCallPa
 
 Within TCPAssignment::packetArrived() and TCPAssignment::systemCallback(), you will implement the following state transition diagram. 	
 
-![Figure 24.15](https://anlab-kaist.github.io/KENSv3/img/fig24-15.png)
+![Figure 24.15](images/tcp-diagram.png)
 
 [1] TCP/IP Illustrated, Volume 2, Gary R. Wright and W. Richard Stevens, 1995, Addison-Wesley.
