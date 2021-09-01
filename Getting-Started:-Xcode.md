@@ -30,22 +30,22 @@ $ open e.xcodeproj
 ## Build and Test
 
 1. Select target to test
-![xcode-1](http://anlab-kaist.github.io/KENSv3/img/xcode-1.png)
-![xcode-2](http://anlab-kaist.github.io/KENSv3/img/xcode-2.png)
+![xcode-1](images/xcode-1.png)
+![xcode-2](images/xcode-2.png)
 
 2. Build and run
-![xcode-3](http://anlab-kaist.github.io/KENSv3/img/xcode-3.png)
+![xcode-3](images/xcode-3.png)
 
 
 ## Debug
 
 
 1. Go to `TCPAssignment.cpp` 
-![xcode-4](http://anlab-kaist.github.io/KENSv3/img/xcode-4.png)
+![xcode-4](images/xcode-4.png)
 2. Add a break point
-![xcode-5](http://anlab-kaist.github.io/KENSv3/img/xcode-5.png)
+![xcode-5](images/xcode-5.png)
 3. Build and run
-![xcode-6](http://anlab-kaist.github.io/KENSv3/img/xcode-6.png)
+![xcode-6](images/xcode-6.png)
 
 
 

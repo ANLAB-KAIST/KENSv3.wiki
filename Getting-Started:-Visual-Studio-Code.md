@@ -23,20 +23,20 @@
 1. Download and extract [latest version](https://github.com/ANLAB-KAIST/KENSv3/archive/master.zip).
 2. Launch Visual Studio Code and open the extracted directory. For Widnows + WSL, please follow this [instructions](https://docs.microsoft.com/windows/wsl/tutorials/wsl-vscode).
 3. Go to CMake menu
-![vscode-1](http://anlab-kaist.github.io/KENSv3/img/vscode-1.png)
+![vscode-1](images/vscode-1.png)
 4. Configure CMake project
 
 > **Note**
 >
 > You may have to select a kit for CMake. Try [Unspecified] first, and specify a compiler if there is an error.
 
-![vscode-2](http://anlab-kaist.github.io/KENSv3/img/vscode-2.png)
-![vscode-3](http://anlab-kaist.github.io/KENSv3/img/vscode-3.png)
+![vscode-2](images/vscode-2.png)
+![vscode-3](images/vscode-3.png)
 5. Select and right click target to build
 6. Build or run selected target
 
-![vscode-5](http://anlab-kaist.github.io/KENSv3/img/vscode-5.png)
-![vscode-6](http://anlab-kaist.github.io/KENSv3/img/vscode-6.png)
+![vscode-5](images/vscode-5.png)
+![vscode-6](images/vscode-6.png)
 
 
 

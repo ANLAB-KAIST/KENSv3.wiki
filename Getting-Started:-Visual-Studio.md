@@ -12,11 +12,11 @@
 1. Download and extract [latest version](https://github.com/ANLAB-KAIST/KENSv3/archive/master.zip).
 2. Open extracted folder via "Open a local folder"
 
-![vs-1](http://anlab-kaist.github.io/KENSv3/img/vs-1.png)
+![vs-1](images/vs-1.png)
 
 3. Right click `CMakeLists.txt` and "Generate Cache"
 
-![vs-11](http://anlab-kaist.github.io/KENSv3/img/vs-11.png)
+![vs-11](images/vs-11.png)
 
 4. Project setup complete
 
@@ -24,20 +24,20 @@
 
 1. Select target to run
 
-![vs-12](http://anlab-kaist.github.io/KENSv3/img/vs-12.png)
+![vs-12](images/vs-12.png)
 
 2. Build and run selected target.
 
-![vs-13](http://anlab-kaist.github.io/KENSv3/img/vs-13.png)
+![vs-13](images/vs-13.png)
 
 ## Debugging
 
 1. Go to `TCPAssignment.cpp` and add a breakpoint
 
-![vs-14](http://anlab-kaist.github.io/KENSv3/img/vs-14.png)
+![vs-14](images/vs-14.png)
 
 2. Build and run debugger
 
-![vs-15](http://anlab-kaist.github.io/KENSv3/img/vs-15.png)
+![vs-15](images/vs-15.png)
 
 
