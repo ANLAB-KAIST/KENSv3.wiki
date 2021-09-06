@@ -18,7 +18,7 @@
 > - (3p): library functions (POSIX manual)
 > - (7): conventions and miscellany
 
-- TCP/IP (**Read First**): [tcp(7)](https://man7.org/linux/man-pages/man7/tcp.7.html), [ip(7)](https://man7.org/linux/man-pages/man7/ip.7.html), [socket(7)](https://man7.org/linux/man-pages/man7/socket.7.html)
+- TCP/IP (**Read First**): [socket(7)](https://man7.org/linux/man-pages/man7/socket.7.html), [tcp(7)](https://man7.org/linux/man-pages/man7/tcp.7.html), [ip(7)](https://man7.org/linux/man-pages/man7/ip.7.html)
 - socket: [socket(2)](https://man7.org/linux/man-pages/man2/socket.2.html). [socket(3p)](https://man7.org/linux/man-pages/man3/socket.3p.html)
 - connect: [connect(2)](https://man7.org/linux/man-pages/man2/connect.2.html), [connect(3p)](https://man7.org/linux/man-pages/man3/connect.3p.html)
 - bind: [bind(2)](https://man7.org/linux/man-pages/man2/bind.2.html), [bind(3p)](https://man7.org/linux/man-pages/man3/bind.3p.html)
