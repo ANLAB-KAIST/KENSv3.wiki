@@ -1,8 +1,24 @@
 Welcome to the KENSv3 wiki!
 
-## See First
+## System Requirements
 
-[System Requirements](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Requirements)
+### Operating Systems and Distros
+
+- Recommended: Ubuntu 18.04, Ubuntu 20.04
+- Okay: Other Linux distros, macOS, Windows + WSL2
+- May Work: Windows Native (MSVC)
+
+
+### Compiler
+
+KENS v3.1 or higher requires [C++17](https://en.cppreference.com/w/cpp/17).
+
+| Environment | Supported Compilers                                         |
+| ----------- |------------------------------------------------------------ |
+| Windows     | MSVC (19.10), Clang (only 11)                               |
+| macOS       | AppleClang (10.0.0 or higher)                               | 
+| Linux       | GCC (7, 8, 9, 10), ~~Clang (7, 8, 9, 10, 11)~~                  |
+
 
 ## Getting Started
 
@@ -14,16 +30,8 @@ Welcome to the KENSv3 wiki!
 | Linux (x64)           | [CLI](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-CLI-(Linux)), [Visual Studio Code](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio-Code), [IDE (unofficial)](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html#extra-generators)  |
 | Docker (x64)          | [CLI](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Docker)                        |
 
-
-## Assignments
-
+## Projects
 - [Introduction](https://github.com/ANLAB-KAIST/KENSv3/wiki/Assignment:-0.-Introduction)
-- [Part I: Basics ‒ socket(), open(), getsockname()](https://github.com/ANLAB-KAIST/KENSv3/wiki/Assignment:-1.-Basics-‒-socket(),-open(),-getsockname())
-- [Part II: 3-way Handshaking](https://github.com/ANLAB-KAIST/KENSv3/wiki/Assignment:-2.-3%E2%80%90way-Handshake)
-- [Part III: Data Transfer](https://github.com/ANLAB-KAIST/KENSv3/wiki/Assignment:-3.-Reliable-Data-Transfer)
-- [[Part IV: Congestion Control]]
-- [Routing Assignment: Distance Vector Routing](https://github.com/ANLAB-KAIST/KENSv3/wiki/Routing-Assignment:-Distance-Vector-Routing)
-
 
 ## Tips
 
