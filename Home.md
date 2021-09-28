@@ -30,9 +30,6 @@ KENS v3.1 or higher requires [C++17](https://en.cppreference.com/w/cpp/17).
 | Linux (x64)           | [CLI](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-CLI-(Linux)), [Visual Studio Code](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio-Code), [IDE (unofficial)](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html#extra-generators)  |
 | Docker (x64)          | [CLI](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Docker)                        |
 
-## Projects
-- [Introduction](https://github.com/ANLAB-KAIST/KENSv3/wiki/Assignment:-0.-Introduction)
-
 ## Tips
 
 - [Managing File Descriptors](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Managing-File-Descriptors)
