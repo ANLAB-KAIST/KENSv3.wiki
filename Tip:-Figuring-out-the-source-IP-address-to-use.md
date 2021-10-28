@@ -3,7 +3,7 @@ In such a case, the TCP layer needs to choose, among the two IP addresses, which
  
 In KENS, you do not need to implement an IP layer routing protocol or set up routing manually.
 KENS offers a prebuilt routing table and the longest prefix matching algorithm.
-You just call [`RoutingInfo`](http://anlab-kaist.github.io/KENSv3/doc/class_e_1_1_routing_info.html) class to determine the source IP address, its corresponding outgoing NIC port, and its MAC address.
+You just call [`RoutingInfoInterface`](http://anlab-kaist.github.io/KENSv3/doc/class_e_1_1_routing_info_interface.html) class to determine the source IP address, its corresponding outgoing NIC port, and its MAC address.
 
 
 ## Lookup Routing table
