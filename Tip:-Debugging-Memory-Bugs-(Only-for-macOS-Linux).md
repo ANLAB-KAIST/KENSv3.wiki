@@ -1,7 +1,7 @@
 In KENS, which is a C++-based project, [memory bugs](https://en.wikipedia.org/wiki/Memory_corruption) are one of the major sources of failures (segmentation fault, data race, memory corruption, etc.).
 However, fixing memory bugs is not an easy task even for experienced programmers.
 
-KENS provides an [address sanitizer](https://github.com/google/sanitizers/wiki/AddressSanitizer) option for memory debugging (only for Linux).
+KENS provides an [address sanitizer](https://github.com/google/sanitizers/wiki/AddressSanitizer) option for memory debugging (only for macOS/Linux).
 
 You can try address sanitizer using the below instructions.
 
