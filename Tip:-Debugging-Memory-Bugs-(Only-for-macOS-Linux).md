@@ -17,57 +17,56 @@ You can use this output (stack traces, address) to debug memory bugs.
 
 ```
 =================================================================
-==31759==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x602000000638 at pc 0x564b9be19d81 bp 0x7ffd48b01970 sp 0x7ffd48b01968
-READ of size 4 at 0x602000000638 thread T0
-    #0 0x564b9be19d80 in E::TCPAssignment::initialize() /home/pusnow/E/app/kens/TCPAssignment.cpp:28
-    #1 0x564b9bdefe20 in E::Host::initializeHostModule(char const*) (/home/pusnow/E/build/app/kens/kens-part1+0x33e20)
-    #2 0x564b9be00449 in TestEnv1<E::TCPAssignmentProvider>::SetUp() /home/pusnow/E/app/kens/testenv.hpp:139
-    #3 0x564b9bf3e748 in void testing::internal::HandleSehExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:2433
-    #4 0x564b9bf30363 in void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:2469
-    #5 0x564b9bedd971 in testing::Test::Run() /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:2503
-    #6 0x564b9beded86 in testing::TestInfo::Run() /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:2684
-    #7 0x564b9bedfa02 in testing::TestSuite::Run() /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:2816
-    #8 0x564b9befaf08 in testing::internal::UnitTestImpl::RunAllTests() /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:5338
-    #9 0x564b9bf40fd1 in bool testing::internal::HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool>(testing::internal::UnitTestImpl*, bool (testing::internal::UnitTestImpl::*)(), char const*) /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:2433
-    #10 0x564b9bf32c2c in bool testing::internal::HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool>(testing::internal::UnitTestImpl*, bool (testing::internal::UnitTestImpl::*)(), char const*) /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:2469
-    #11 0x564b9bef7d97 in testing::UnitTest::Run() /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:4925
-    #12 0x564b9becae7f in RUN_ALL_TESTS() /home/pusnow/E/build/_deps/googletest-src/googletest/include/gtest/gtest.h:2473
-    #13 0x564b9becad82 in main /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest_main.cc:45
-    #14 0x7f73f848fd09 in __libc_start_main ../csu/libc-start.c:308
-    #15 0x564b9bdef499 in _start (/home/pusnow/E/build/app/kens/kens-part1+0x33499)
+==12125==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x6020000006d8 at pc 0x00010c4db291 bp 0x7ff7b3aa3390 sp 0x7ff7b3aa3388
+READ of size 4 at 0x6020000006d8 thread T0
+    #0 0x10c4db290 in E::TCPAssignment::initialize() TCPAssignment.cpp:27
+    #1 0x10c4775d1 in E::Host::initializeHostModule(char const*) E_Host.hpp:409
+    #2 0x10c460bf7 in TestEnv1<E::TCPAssignmentProvider>::SetUp() testenv.hpp:139
+    #3 0x10c6d69bd in void testing::internal::HandleSehExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) gtest.cc:2433
+    #4 0x10c64f028 in void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) gtest.cc:2469
+    #5 0x10c64e961 in testing::Test::Run() gtest.cc:2503
+    #6 0x10c6518cb in testing::TestInfo::Run() gtest.cc:2684
+    #7 0x10c654038 in testing::TestSuite::Run() gtest.cc:2816
+    #8 0x10c672342 in testing::internal::UnitTestImpl::RunAllTests() gtest.cc:5338
+    #9 0x10c6e55a5 in bool testing::internal::HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool>(testing::internal::UnitTestImpl*, bool (testing::internal::UnitTestImpl::*)(), char const*) gtest.cc:2433
+    #10 0x10c671292 in bool testing::internal::HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool>(testing::internal::UnitTestImpl*, bool (testing::internal::UnitTestImpl::*)(), char const*) gtest.cc:2469
+    #11 0x10c670d1c in testing::UnitTest::Run() gtest.cc:4925
+    #12 0x10c628610 in RUN_ALL_TESTS() gtest.h:2473
+    #13 0x10c628584 in main gtest_main.cc:45
+    #14 0x1142794fd in start+0x1cd (dyld:x86_64+0x54fd)
 
-0x602000000638 is located 4 bytes to the right of 4-byte region [0x602000000630,0x602000000634)
+0x6020000006d8 is located 4 bytes to the right of 4-byte region [0x6020000006d0,0x6020000006d4)
 allocated by thread T0 here:
-    #0 0x7f73f8a24e8f in __interceptor_malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:145
-    #1 0x564b9be19d41 in E::TCPAssignment::initialize() /home/pusnow/E/app/kens/TCPAssignment.cpp:26
-    #2 0x564b9bdefe20 in E::Host::initializeHostModule(char const*) (/home/pusnow/E/build/app/kens/kens-part1+0x33e20)
-    #3 0x564b9be00449 in TestEnv1<E::TCPAssignmentProvider>::SetUp() /home/pusnow/E/app/kens/testenv.hpp:139
-    #4 0x564b9bf3e748 in void testing::internal::HandleSehExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:2433
-    #5 0x564b9bf30363 in void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:2469
-    #6 0x564b9bedd971 in testing::Test::Run() /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:2503
-    #7 0x564b9beded86 in testing::TestInfo::Run() /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:2684
-    #8 0x564b9bedfa02 in testing::TestSuite::Run() /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:2816
-    #9 0x564b9befaf08 in testing::internal::UnitTestImpl::RunAllTests() /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:5338
-    #10 0x564b9bf40fd1 in bool testing::internal::HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool>(testing::internal::UnitTestImpl*, bool (testing::internal::UnitTestImpl::*)(), char const*) /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:2433
-    #11 0x564b9bf32c2c in bool testing::internal::HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool>(testing::internal::UnitTestImpl*, bool (testing::internal::UnitTestImpl::*)(), char const*) /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:2469
-    #12 0x564b9bef7d97 in testing::UnitTest::Run() /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest.cc:4925
-    #13 0x564b9becae7f in RUN_ALL_TESTS() /home/pusnow/E/build/_deps/googletest-src/googletest/include/gtest/gtest.h:2473
-    #14 0x564b9becad82 in main /home/pusnow/E/build/_deps/googletest-src/googletest/src/gtest_main.cc:45
-    #15 0x7f73f848fd09 in __libc_start_main ../csu/libc-start.c:308
+    #0 0x10cf734c0 in wrap_malloc+0xa0 (libclang_rt.asan_osx_dynamic.dylib:x86_64h+0x484c0)
+    #1 0x10c4db235 in E::TCPAssignment::initialize() TCPAssignment.cpp:26
+    #2 0x10c4775d1 in E::Host::initializeHostModule(char const*) E_Host.hpp:409
+    #3 0x10c460bf7 in TestEnv1<E::TCPAssignmentProvider>::SetUp() testenv.hpp:139
+    #4 0x10c6d69bd in void testing::internal::HandleSehExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) gtest.cc:2433
+    #5 0x10c64f028 in void testing::internal::HandleExceptionsInMethodIfSupported<testing::Test, void>(testing::Test*, void (testing::Test::*)(), char const*) gtest.cc:2469
+    #6 0x10c64e961 in testing::Test::Run() gtest.cc:2503
+    #7 0x10c6518cb in testing::TestInfo::Run() gtest.cc:2684
+    #8 0x10c654038 in testing::TestSuite::Run() gtest.cc:2816
+    #9 0x10c672342 in testing::internal::UnitTestImpl::RunAllTests() gtest.cc:5338
+    #10 0x10c6e55a5 in bool testing::internal::HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool>(testing::internal::UnitTestImpl*, bool (testing::internal::UnitTestImpl::*)(), char const*) gtest.cc:2433
+    #11 0x10c671292 in bool testing::internal::HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool>(testing::internal::UnitTestImpl*, bool (testing::internal::UnitTestImpl::*)(), char const*) gtest.cc:2469
+    #12 0x10c670d1c in testing::UnitTest::Run() gtest.cc:4925
+    #13 0x10c628610 in RUN_ALL_TESTS() gtest.h:2473
+    #14 0x10c628584 in main gtest_main.cc:45
+    #15 0x1142794fd in start+0x1cd (dyld:x86_64+0x54fd)
 
-SUMMARY: AddressSanitizer: heap-buffer-overflow /home/pusnow/E/app/kens/TCPAssignment.cpp:28 in E::TCPAssignment::initialize()
+SUMMARY: AddressSanitizer: heap-buffer-overflow TCPAssignment.cpp:27 in E::TCPAssignment::initialize()
 Shadow bytes around the buggy address:
-  0x0c047fff8070: fa fa fd fd fa fa fd fd fa fa fd fa fa fa fd fa
-  0x0c047fff8080: fa fa fd fd fa fa fd fa fa fa 00 00 fa fa fd fd
-  0x0c047fff8090: fa fa fd fd fa fa fd fa fa fa 00 00 fa fa fd fd
-  0x0c047fff80a0: fa fa fd fd fa fa fd fd fa fa fd fa fa fa 00 00
-  0x0c047fff80b0: fa fa fd fd fa fa 00 00 fa fa 00 00 fa fa 00 00
-=>0x0c047fff80c0: fa fa 00 00 fa fa 04[fa]fa fa fa fa fa fa fa fa
-  0x0c047fff80d0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
-  0x0c047fff80e0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
-  0x0c047fff80f0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
-  0x0c047fff8100: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
-  0x0c047fff8110: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x1c0400000080: fa fa fd fa fa fa 00 00 fa fa fd fd fa fa fd fa
+  0x1c0400000090: fa fa 00 00 fa fa fd fd fa fa fd fd fa fa fd fa
+  0x1c04000000a0: fa fa 00 00 fa fa fd fd fa fa fd fd fa fa fd fd
+  0x1c04000000b0: fa fa fd fa fa fa 00 00 fa fa fd fd fa fa fd fd
+  0x1c04000000c0: fa fa 00 00 fa fa 00 00 fa fa 00 00 fa fa 00 00
+=>0x1c04000000d0: fa fa fd fd fa fa fd fd fa fa 04[fa]fa fa fa fa
+  0x1c04000000e0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x1c04000000f0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x1c0400000100: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x1c0400000110: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x1c0400000120: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
 Shadow byte legend (one shadow byte represents 8 application bytes):
   Addressable:           00
   Partially addressable: 01 02 03 04 05 06 07 
@@ -88,7 +87,7 @@ Shadow byte legend (one shadow byte represents 8 application bytes):
   Left alloca redzone:     ca
   Right alloca redzone:    cb
   Shadow gap:              cc
-==31759==
+==12125==
 ```
 
 
