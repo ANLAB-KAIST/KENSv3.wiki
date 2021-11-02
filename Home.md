@@ -39,6 +39,7 @@ KENS v3.1 or higher requires [C++17](https://en.cppreference.com/w/cpp/17).
 - [Using a Timer](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Using-a-Timer)
 - [Networking Utilities](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Networking-Utilities)
 - [Using pcap files](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Using-pcap-files)
+- [Debugging Memory Bugs (Only for macOS Linux)](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Debugging-Memory-Bugs-(Only-for-macOS-Linux))
 ## Resources
 
 - [API Documentation](http://anlab-kaist.github.io/KENSv3/doc/)
