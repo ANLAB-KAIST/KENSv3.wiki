@@ -1,6 +1,6 @@
 > **Disclaimer**
 >
-> KENS under Windows native environment is unstable. Please, test your source codes in a different environment before submitting.
+> KENS under Windows native environment is obsolete. Please, do not use.
 
 ## Prerequisites
 
