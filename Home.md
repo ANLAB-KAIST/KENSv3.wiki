@@ -6,7 +6,7 @@ Welcome to the KENSv3 wiki!
 
 - Recommended: Ubuntu 18.04, Ubuntu 20.04
 - Okay: Other Linux distros, macOS, Windows + WSL2
-- May Work: Windows Native (MSVC)
+- ~~May Work: Windows Native (MSVC)~~
 
 
 ### Compiler
@@ -15,7 +15,7 @@ KENS v3.1 or higher requires [C++17](https://en.cppreference.com/w/cpp/17).
 
 | Environment | Supported Compilers                                         |
 | ----------- |------------------------------------------------------------ |
-| Windows     | MSVC (19.10), Clang (only 11)                               |
+| Windows     | ~~MSVC (19.10), Clang (only 11)~~                            |
 | macOS       | AppleClang (10.0.0 or higher)                               | 
 | Linux       | GCC (7, 8, 9, 10), ~~Clang (7, 8, 9, 10, 11)~~                  |
 
@@ -24,7 +24,7 @@ KENS v3.1 or higher requires [C++17](https://en.cppreference.com/w/cpp/17).
 
 |                       |  Supported Environments        |
 | --------------------- | ------------------------------ |
-| Windows (x64, **obsolete**)   | [CLI (obsolete)](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-CLI-(Windows)) , [Visual Studio (obsolete)](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio), [Visual Studio Code (obsolete)](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio-Code)         |
+| ~~Windows (x64, **obsolete**)~~   | ~~[CLI (obsolete)](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-CLI-(Windows)) , [Visual Studio (obsolete)](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio), [Visual Studio Code (obsolete)](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio-Code)~~         |
 | Windows + WSL (x64)   | [CLI](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-CLI-(Windows-WSL)) , [Visual Studio](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio-(WSL)), [Visual Studio Code](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio-Code)     |
 | macOS (x64, aarch64)  | [CLI](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-CLI-(macOS)), [Xcode](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Xcode), [Visual Studio Code](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio-Code)             |
 | Linux (x64)           | [CLI](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-CLI-(Linux)), [Visual Studio Code](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio-Code), [IDE (unofficial)](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html#extra-generators)  |
