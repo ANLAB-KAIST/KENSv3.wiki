@@ -30,7 +30,7 @@ sudo apt update && sudo apt install -y g++ gdb make ninja-build rsync zip
 7. Project setup complete
 ![vs-5](images/vs-5.png)
 
-## Build and run
+## Build and run (see CLI document for target explanation)
 
 1. Select target to run
 
