@@ -30,18 +30,45 @@ $ make -j$(nproc)
 
 ## Test
 
-- Running parts
+### Socket Programming (PA#1)
+
+Run following binary.
+
+```bash
+$ ./app/echo/echo
+```
+
+You can use non-kens binary to run the echo application via following.
+
+```bash
+$ ./app/echo/echo-non-kens
+```
+
+
+### TCP (PA#2 & PA#3)
+
+Run following binaries to test your TCP implementation (part1 and part2 for PA#2).
+
+#### Part 1 & 2 (PA#2)
+
 ```bash
 $ ./app/kens/kens-part1
 $ ./app/kens/kens-part2
+```
+
+#### Part 3 and unreliable tests (PA#3)
+
+
+```bash
 $ ./app/kens/kens-part3
-$ ./app/kens/kens-part4
 $ ./app/kens/kens-part1-unreliable
 $ ./app/kens/kens-part2-unreliable
 $ ./app/kens/kens-part3-unreliable
-$ ./app/kens/kens-part4-unreliable
-$ ./app/routing/routing-all
 ```
+
+#### Running prebuilt solutions
+
+You can run KENS with prebuilt solutions.
 
 - Running prebuilt solutions
 ```bash
@@ -56,5 +83,13 @@ $ ./app/kens/kens-part4-unreliable-run-solution
 ```
 
 
+
+### Routing (PA#4)
+
+Use routing-all to test routing assignment.
+
+```bash
+$ ./app/routing/routing-all
+```
 
 
