@@ -27,7 +27,7 @@ $ cd build
 $ open e.xcodeproj 
 ```
 
-## Build and Test
+## Build and Test (see CLI document for target explanation)
 
 1. Select target to test
 ![xcode-1](images/xcode-1.png)
