@@ -54,25 +54,29 @@ $ ./app/echo/echo-non-kens
 ```
 
 
-### TCP (PA#2 & PA#3)
+### TCP
 
 Run following binaries to test your TCP implementation (part1 and part2 for PA#2).
 
-#### Part 1 & 2 (PA#2)
+#### Open, bind, handshake, and close (PA#2)
 
 ```bash
-$ ./app/kens/kens-part1
-$ ./app/kens/kens-part2
+$ ./app/kens/test-kens-open
+$ ./app/kens/test-kens-bind
+$ ./app/kens/test-kens-handshake
+$ ./app/kens/test-kens-close
 ```
 
-#### Part 3 and unreliable tests (PA#3)
+#### Transfer and unreliable tests (PA#3)
 
 
 ```bash
-$ ./app/kens/kens-part3
-$ ./app/kens/kens-part1-unreliable
-$ ./app/kens/kens-part2-unreliable
-$ ./app/kens/kens-part3-unreliable
+$ ./app/kens/test-kens-transfer
+$ ./app/kens/test-kens-open-unreliable
+$ ./app/kens/test-kens-bind-unreliable
+$ ./app/kens/test-kens-handshake-unreliable
+$ ./app/kens/test-kens-close-unreliable
+$ ./app/kens/test-kens-transfer-unreliable
 ```
 
 #### Running prebuilt solutions
@@ -81,14 +85,16 @@ You can run KENS with prebuilt solutions.
 
 - Running prebuilt solutions
 ```bash
-$ ./app/kens/kens-part1-run-solution 
-$ ./app/kens/kens-part2-run-solution 
-$ ./app/kens/kens-part3-run-solution 
-$ ./app/kens/kens-part4-run-solution 
-$ ./app/kens/kens-part1-unreliable-run-solution 
-$ ./app/kens/kens-part2-unreliable-run-solution 
-$ ./app/kens/kens-part3-unreliable-run-solution 
-$ ./app/kens/kens-part4-unreliable-run-solution 
+$ ./app/kens/test-kens-open-run-solution
+$ ./app/kens/test-kens-bind-run-solution
+$ ./app/kens/test-kens-handshake-run-solution
+$ ./app/kens/test-kens-close-run-solution
+$ ./app/kens/test-kens-transfer-run-solution
+$ ./app/kens/test-kens-open-unreliable-run-solution
+$ ./app/kens/test-kens-bind-unreliable-run-solution
+$ ./app/kens/test-kens-handshake-unreliable-run-solution
+$ ./app/kens/test-kens-close-unreliable-run-solution
+$ ./app/kens/test-kens-transfer-unreliable-run-solution
 ```
 
 
