@@ -30,6 +30,19 @@ KENS v3.1 or higher requires [C++17](https://en.cppreference.com/w/cpp/17).
 | Linux (x64)           | [CLI](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-CLI-(Linux)), [Visual Studio Code](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Visual-Studio-Code), [IDE (unofficial)](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html#extra-generators)  |
 | Docker (x64)          | [CLI](https://github.com/ANLAB-KAIST/KENSv3/wiki/Getting-Started:-Docker)                        |
 
+
+## PA and Test Cases
+
+### 2022 Spring
+
+| Project Assignment | Test Binaries |
+| ------------------ | ------------- |
+| PA1 | `echo` |
+| PA2 | `test-kens-bind`, `test-kens-close`, `test-kens-handshake`, `test-kens-open` |
+| PA3 | `test-transfer`, `test-kens-bind-unreliable`, `test-kens-close-unreliable`, `test-kens-handshake-unreliable`, `test-kens-open-unreliable`, `test-transfer-unreliable`|
+| PA4 | `routing-all` |
+
+
 ## Tips
 
 - [Managing File Descriptors](https://github.com/ANLAB-KAIST/KENSv3/wiki/Tip:-Managing-File-Descriptors)
