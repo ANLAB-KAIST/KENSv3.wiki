@@ -36,16 +36,6 @@ KENS v3.1 or higher requires [C++17](https://en.cppreference.com/w/cpp/17).
 | 2021 Fall | [PA2](pdfs/2021f/pa2.pdf), [PA2](pdfs/2021f/pa3.pdf), [PA2](pdfs/2021f/pa4.pdf) |
 | 2021 Spring | [PA2](pdfs/2021s/pa2.pdf), [PA2](pdfs/2021s/pa3.pdf), [PA2](pdfs/2021s/pa4.pdf) |
 
-## PA and Test Cases
-
-### 2022 Spring
-
-| Project Assignment | Test Binaries |
-| ------------------ | ------------- |
-| PA1 | `echo` |
-| PA2 | `test-kens-bind`, `test-kens-close`, `test-kens-handshake`, `test-kens-open` |
-| PA3 | `test-transfer`, `test-kens-bind-unreliable`, `test-kens-close-unreliable`, `test-kens-handshake-unreliable`, `test-kens-open-unreliable`, `test-transfer-unreliable`|
-| PA4 | `routing-all` |
 
 ## Tips
 
