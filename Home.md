@@ -30,7 +30,7 @@ KENS v3.1 or higher requires [C++17](https://en.cppreference.com/w/cpp/17).
 
 ## Project Assignments
 
-| Semester | Documents (PDF) |
+| Semester | PDFs |
 | -------- | --------------- |
 | 2022 Spring | [PA1](pdfs/2022s/pa1.pdf), [PA2](pdfs/2022s/pa2.pdf), TBU |
 | 2021 Fall | [PA2](pdfs/2021f/pa2.pdf), [PA3](pdfs/2021f/pa3.pdf), [PA4](pdfs/2021f/pa4.pdf) |
