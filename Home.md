@@ -36,6 +36,10 @@ KENS v3.1 or higher requires [C++17](https://en.cppreference.com/w/cpp/17).
 | 2021 Fall | [PA2](pdfs/2021f/pa2.pdf), [PA3](pdfs/2021f/pa3.pdf), [PA4](pdfs/2021f/pa4.pdf) |
 | 2021 Spring | [PA2](pdfs/2021s/pa2.pdf), [PA3](pdfs/2021s/pa3.pdf), [PA4](pdfs/2021s/pa4.pdf) |
 
+## Discussions
+
+https://github.com/ANLAB-KAIST/KENSv3/discussions
+
 
 ## Tips
 
