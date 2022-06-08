@@ -3,6 +3,7 @@
 - *TCP/IP Illustrated, Vol. 1: The Protocols* by Kevin R. Fall and W. Richard Stevens
 - *TCP/IP Illustrated, Vol. 2: The Implementation* by Gary R. Wright and W. Richard Stevens
 - *TCP/IP Illustrated: Vol. 3: TCP for Transactions, HTTP, NNTP and the Unix Domain Protocols* by W. Richard Stevens
+- *[Beej's Guide to Network Programming Using Internet Sockets](https://beej.us/guide/bgnet/)* by Brian "Beej Jorgensen" Hall
 
 ## RFCs
 
