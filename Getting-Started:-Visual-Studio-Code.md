@@ -44,7 +44,7 @@
 
 ### CMake Tools Error
 
-Try "Reset CMake Tools extension state" section in [VSCode CMake Tools Troubleshoot](https://github.com/microsoft/vscode-cmake-tools/blob/develop/docs/troubleshoot.md).
+Try "Reset CMake Tools extension state" section in [VSCode CMake Tools Troubleshoot](https://github.com/microsoft/vscode-cmake-tools/blob/main/docs/troubleshoot.md).
 
 ### Intellisense C++17 Configuration
 
