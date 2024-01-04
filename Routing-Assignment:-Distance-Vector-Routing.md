@@ -68,8 +68,7 @@ The following packet captures via WireShark will help you understand the above m
 
 ### Pcap Packet Capture Resources
 
-> **Note**
->
+> [!NOTE]  
 > We use host IP addresses in the address  field of RFC.  Yet the following packet capture pcap files use network numbers or subnet numbers for the destination field. Stick to host IP addresses. 
 
 - A reference to RIPv1 packet format: pcap packet capture log of a basic route exchange between two RIP v1 routers [[src]](https://wiki.wireshark.org/SampleCaptures): https://wiki.wireshark.org/SampleCaptures?action=AttachFile&do=get&target=RIP_v1
