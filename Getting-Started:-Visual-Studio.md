@@ -1,5 +1,4 @@
-> **Disclaimer**
->
+> [!CAUTION]
 > KENS under Windows native environment is obsolete. Please, do not use.
 
 ## Prerequisites
