@@ -13,8 +13,7 @@
 
 ## Linux Manuals
 
-> **Note**
->
+> [!NOTE]  
 > - (2): system calls
 > - (3p): library functions (POSIX manual)
 > - (7): conventions and miscellany
