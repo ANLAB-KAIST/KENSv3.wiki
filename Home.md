@@ -4,7 +4,7 @@ Welcome to the KENSv3 wiki!
 
 ### Operating Systems and Distros
 
-- Recommended: Ubuntu 18.04, Ubuntu 20.04
+- Recommended: Ubuntu 20.04, Ubuntu 22.04,
 - Okay: Other Linux distros, macOS, Windows + WSL2
 - ~~May Work: Windows Native (MSVC)~~
 
