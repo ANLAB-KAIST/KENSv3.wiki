@@ -32,6 +32,10 @@ sudo apt update && sudo apt install -y g++ gdb make ninja-build rsync zip
 
 ## Build and run (see CLI document for target explanation)
 
+> [!NOTE]  
+> - To change random seed, please follow CLI instruction: [[Getting Started: CLI (Linux)]]
+
+
 1. Select target to run
 
 ![vs-6](images/vs-6.png)
