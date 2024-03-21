@@ -38,6 +38,12 @@ Run following binary.
 $ ./app/echo/echo
 ```
 
+Using random seed.
+
+```bash
+$ RANDOM_SEED=1234 ./app/echo/echo
+```
+
 You can use non-kens binary to run the echo application via following.
 
 ```bash
@@ -58,6 +64,15 @@ $ ./app/kens/test-kens-handshake
 $ ./app/kens/test-kens-close
 ```
 
+Using random seed.
+
+```bash
+$ RANDOM_SEED=1234 ./app/kens/test-kens-open
+$ RANDOM_SEED=1234 ./app/kens/test-kens-bind
+$ RANDOM_SEED=1234 ./app/kens/test-kens-handshake
+$ RANDOM_SEED=1234 ./app/kens/test-kens-close
+```
+
 #### Transfer and unreliable tests (PA#3)
 
 
@@ -68,6 +83,17 @@ $ ./app/kens/test-kens-bind-unreliable
 $ ./app/kens/test-kens-handshake-unreliable
 $ ./app/kens/test-kens-close-unreliable
 $ ./app/kens/test-kens-transfer-unreliable
+```
+
+Using random seed.
+
+```bash
+$ RANDOM_SEED=1234 ./app/kens/test-kens-transfer
+$ RANDOM_SEED=1234 ./app/kens/test-kens-open-unreliable
+$ RANDOM_SEED=1234 ./app/kens/test-kens-bind-unreliable
+$ RANDOM_SEED=1234 ./app/kens/test-kens-handshake-unreliable
+$ RANDOM_SEED=1234 ./app/kens/test-kens-close-unreliable
+$ RANDOM_SEED=1234 ./app/kens/test-kens-transfer-unreliable
 ```
 
 #### Running prebuilt solutions
