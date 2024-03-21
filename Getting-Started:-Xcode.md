@@ -34,6 +34,11 @@ $ open e.xcodeproj
 ![xcode-2](images/xcode-2.png)
 
 2. Build and run
+
+
+> [!NOTE]  
+> - To change random seed, please follow CLI instruction: [[Getting Started: CLI (macOS)]]
+
 ![xcode-3](images/xcode-3.png)
 
 
