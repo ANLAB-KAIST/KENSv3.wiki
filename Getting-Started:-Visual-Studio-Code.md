@@ -20,6 +20,10 @@
 
 ## Build and run
 
+> [!NOTE]  
+> - To change random seed, please follow CLI instruction: [[Getting Started: CLI (macOS)]] or [[Getting Started: CLI (Linux)]]
+
+
 1. Download and extract [latest version](https://github.com/ANLAB-KAIST/KENSv3/archive/master.zip).
 2. Launch Visual Studio Code and open the extracted directory. For Widnows + WSL, please follow this [instructions](https://docs.microsoft.com/windows/wsl/tutorials/wsl-vscode).
 3. Go to CMake menu
